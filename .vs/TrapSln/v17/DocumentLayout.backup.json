@@ -1,0 +1,438 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Software\\Traps\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7178161-4418-41DF-B175-61CDCE017BD4}|API\\API.csproj|e:\\software\\traps\\api\\controllers\\lookupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7178161-4418-41DF-B175-61CDCE017BD4}|API\\API.csproj|solutionrelative:api\\controllers\\lookupscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93CF62B6-5D10-428D-AC2A-263796266CFE}|Service\\Service.csproj|e:\\software\\traps\\service\\services\\lookupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93CF62B6-5D10-428D-AC2A-263796266CFE}|Service\\Service.csproj|solutionrelative:service\\services\\lookupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|e:\\software\\traps\\core\\interfaces\\iservices\\ilookupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|solutionrelative:core\\interfaces\\iservices\\ilookupsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|e:\\software\\traps\\core\\dtos\\lookups\\lookupsreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|solutionrelative:core\\dtos\\lookups\\lookupsreaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7178161-4418-41DF-B175-61CDCE017BD4}|API\\API.csproj|e:\\software\\traps\\api\\controllers\\auth\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7178161-4418-41DF-B175-61CDCE017BD4}|API\\API.csproj|solutionrelative:api\\controllers\\auth\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7178161-4418-41DF-B175-61CDCE017BD4}|API\\API.csproj|e:\\software\\traps\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7178161-4418-41DF-B175-61CDCE017BD4}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C3439F-58DF-4702-9F53-F8E139EC5A99}|Infrastructure\\Infrastructure.csproj|e:\\software\\traps\\infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C3439F-58DF-4702-9F53-F8E139EC5A99}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repositories\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|e:\\software\\traps\\core\\interfaces\\irepositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|solutionrelative:core\\interfaces\\irepositories\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C3439F-58DF-4702-9F53-F8E139EC5A99}|Infrastructure\\Infrastructure.csproj|e:\\software\\traps\\infrastructure\\configurations\\trapconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C3439F-58DF-4702-9F53-F8E139EC5A99}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configurations\\trapconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C3439F-58DF-4702-9F53-F8E139EC5A99}|Infrastructure\\Infrastructure.csproj|e:\\software\\traps\\infrastructure\\seeding\\modelbuilderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C3439F-58DF-4702-9F53-F8E139EC5A99}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\seeding\\modelbuilderextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\Software\\Traps\\Infrastructure\\Data\\Migrations\\20250903081844_Lookups.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Infrastructure\\Data\\Migrations\\20250903081844_Lookups.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C3439F-58DF-4702-9F53-F8E139EC5A99}|Infrastructure\\Infrastructure.csproj|e:\\software\\traps\\infrastructure\\data\\trapdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C3439F-58DF-4702-9F53-F8E139EC5A99}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\data\\trapdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|e:\\software\\traps\\core\\entities\\auth\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|solutionrelative:core\\entities\\auth\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96C3439F-58DF-4702-9F53-F8E139EC5A99}|Infrastructure\\Infrastructure.csproj|e:\\software\\traps\\infrastructure\\configurations\\readdetailsconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96C3439F-58DF-4702-9F53-F8E139EC5A99}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\configurations\\readdetailsconfigurations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7178161-4418-41DF-B175-61CDCE017BD4}|API\\API.csproj|e:\\software\\traps\\api\\controllers\\trapscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7178161-4418-41DF-B175-61CDCE017BD4}|API\\API.csproj|solutionrelative:api\\controllers\\trapscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93CF62B6-5D10-428D-AC2A-263796266CFE}|Service\\Service.csproj|e:\\software\\traps\\service\\services\\trapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93CF62B6-5D10-428D-AC2A-263796266CFE}|Service\\Service.csproj|solutionrelative:service\\services\\trapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|e:\\software\\traps\\core\\helpers\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|solutionrelative:core\\helpers\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Trap_Local_01/True/SqlTable/dbo.Traps.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|e:\\software\\traps\\core\\interfaces\\iservices\\itrapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|solutionrelative:core\\interfaces\\iservices\\itrapservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|e:\\software\\traps\\core\\dtos\\trap\\trapread\\readdetailscreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|solutionrelative:core\\dtos\\trap\\trapread\\readdetailscreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|e:\\software\\traps\\core\\dtos\\globalresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|solutionrelative:core\\dtos\\globalresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|e:\\software\\traps\\core\\constants\\rolename.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|solutionrelative:core\\constants\\rolename.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7178161-4418-41DF-B175-61CDCE017BD4}|API\\API.csproj|e:\\software\\traps\\api\\controllers\\trapreadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7178161-4418-41DF-B175-61CDCE017BD4}|API\\API.csproj|solutionrelative:api\\controllers\\trapreadcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|e:\\software\\traps\\core\\entities\\trapread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20B8436D-631F-463B-A388-B334E2B144A7}|Core\\Core.csproj|solutionrelative:core\\entities\\trapread.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93CF62B6-5D10-428D-AC2A-263796266CFE}|Service\\Service.csproj|e:\\software\\traps\\service\\services\\trapreadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93CF62B6-5D10-428D-AC2A-263796266CFE}|Service\\Service.csproj|solutionrelative:service\\services\\trapreadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 409,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LookupsReadDto.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Core\\DTOs\\Lookups\\LookupsReadDto.cs",
+              "RelativeDocumentMoniker": "Core\\DTOs\\Lookups\\LookupsReadDto.cs",
+              "ToolTip": "E:\\Software\\Traps\\Core\\DTOs\\Lookups\\LookupsReadDto.cs",
+              "RelativeToolTip": "Core\\DTOs\\Lookups\\LookupsReadDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAgAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:41:40.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LookupsController.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\API\\Controllers\\LookupsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\LookupsController.cs",
+              "ToolTip": "E:\\Software\\Traps\\API\\Controllers\\LookupsController.cs*",
+              "RelativeToolTip": "API\\Controllers\\LookupsController.cs*",
+              "ViewState": "AgIAADEAAAAAAAAAAAAswE0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:44:11.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ILookupsService.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Core\\Interfaces\\IServices\\ILookupsService.cs",
+              "RelativeDocumentMoniker": "Core\\Interfaces\\IServices\\ILookupsService.cs",
+              "ToolTip": "E:\\Software\\Traps\\Core\\Interfaces\\IServices\\ILookupsService.cs",
+              "RelativeToolTip": "Core\\Interfaces\\IServices\\ILookupsService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:32:57.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LookupsService.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Service\\Services\\LookupsService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\LookupsService.cs",
+              "ToolTip": "E:\\Software\\Traps\\Service\\Services\\LookupsService.cs*",
+              "RelativeToolTip": "Service\\Services\\LookupsService.cs*",
+              "ViewState": "AgIAADcAAAAAAAAAAAAnwEkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:32:25.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ToolTip": "E:\\Software\\Traps\\Infrastructure\\Repositories\\UnitOfWork.cs",
+              "RelativeToolTip": "Infrastructure\\Repositories\\UnitOfWork.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAcwCsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:31:25.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Core\\Interfaces\\IRepositories\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Core\\Interfaces\\IRepositories\\IUnitOfWork.cs",
+              "ToolTip": "E:\\Software\\Traps\\Core\\Interfaces\\IRepositories\\IUnitOfWork.cs",
+              "RelativeToolTip": "Core\\Interfaces\\IRepositories\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:30:21.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TrapConfigurations.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Infrastructure\\Configurations\\TrapConfigurations.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configurations\\TrapConfigurations.cs",
+              "ToolTip": "E:\\Software\\Traps\\Infrastructure\\Configurations\\TrapConfigurations.cs",
+              "RelativeToolTip": "Infrastructure\\Configurations\\TrapConfigurations.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T07:43:02.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReadDetailsConfigurations.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Infrastructure\\Configurations\\ReadDetailsConfigurations.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Configurations\\ReadDetailsConfigurations.cs",
+              "ToolTip": "E:\\Software\\Traps\\Infrastructure\\Configurations\\ReadDetailsConfigurations.cs",
+              "RelativeToolTip": "Infrastructure\\Configurations\\ReadDetailsConfigurations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T07:04:03.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TrapService.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Service\\Services\\TrapService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\TrapService.cs",
+              "ToolTip": "E:\\Software\\Traps\\Service\\Services\\TrapService.cs",
+              "RelativeToolTip": "Service\\Services\\TrapService.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvygAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:15:56.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Core\\Helpers\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Core\\Helpers\\Mapping\\MappingProfile.cs",
+              "ToolTip": "E:\\Software\\Traps\\Core\\Helpers\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "Core\\Helpers\\Mapping\\MappingProfile.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAewCkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:02:17.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TrapsController.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\API\\Controllers\\TrapsController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\TrapsController.cs",
+              "ToolTip": "E:\\Software\\Traps\\API\\Controllers\\TrapsController.cs",
+              "RelativeToolTip": "API\\Controllers\\TrapsController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:15:48.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "dbo.Traps.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Trap_Local_01/True/SqlTable/dbo.Traps.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/Trap_Local_01/True/SqlTable/dbo.Traps.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-09-02T11:58:37.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ITrapService.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Core\\Interfaces\\IServices\\ITrapService.cs",
+              "RelativeDocumentMoniker": "Core\\Interfaces\\IServices\\ITrapService.cs",
+              "ToolTip": "E:\\Software\\Traps\\Core\\Interfaces\\IServices\\ITrapService.cs",
+              "RelativeToolTip": "Core\\Interfaces\\IServices\\ITrapService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:55:05.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ReadDetailsCreateDto.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Core\\DTOs\\Trap\\TrapRead\\ReadDetailsCreateDto.cs",
+              "RelativeDocumentMoniker": "Core\\DTOs\\Trap\\TrapRead\\ReadDetailsCreateDto.cs",
+              "ToolTip": "E:\\Software\\Traps\\Core\\DTOs\\Trap\\TrapRead\\ReadDetailsCreateDto.cs",
+              "RelativeToolTip": "Core\\DTOs\\Trap\\TrapRead\\ReadDetailsCreateDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwBUAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T11:48:24.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GlobalResponse.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Core\\DTOs\\GlobalResponse.cs",
+              "RelativeDocumentMoniker": "Core\\DTOs\\GlobalResponse.cs",
+              "ToolTip": "E:\\Software\\Traps\\Core\\DTOs\\GlobalResponse.cs",
+              "RelativeToolTip": "Core\\DTOs\\GlobalResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:22:18.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RoleName.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Core\\Constants\\RoleName.cs",
+              "RelativeDocumentMoniker": "Core\\Constants\\RoleName.cs",
+              "ToolTip": "E:\\Software\\Traps\\Core\\Constants\\RoleName.cs",
+              "RelativeToolTip": "Core\\Constants\\RoleName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:13:13.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TrapReadController.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\API\\Controllers\\TrapReadController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\TrapReadController.cs",
+              "ToolTip": "E:\\Software\\Traps\\API\\Controllers\\TrapReadController.cs",
+              "RelativeToolTip": "API\\Controllers\\TrapReadController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:59:38.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TrapRead.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Core\\Entities\\TrapRead.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\TrapRead.cs",
+              "ToolTip": "E:\\Software\\Traps\\Core\\Entities\\TrapRead.cs",
+              "RelativeToolTip": "Core\\Entities\\TrapRead.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:10:50.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "TrapReadService.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Service\\Services\\TrapReadService.cs",
+              "RelativeDocumentMoniker": "Service\\Services\\TrapReadService.cs",
+              "ToolTip": "E:\\Software\\Traps\\Service\\Services\\TrapReadService.cs",
+              "RelativeToolTip": "Service\\Services\\TrapReadService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAhwCYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T12:01:41.077Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 151,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\API\\Controllers\\Auth\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\Auth\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\Software\\Traps\\API\\Controllers\\Auth\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "API\\Controllers\\Auth\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAA1wDAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:51:50.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ModelBuilderExtensions.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Infrastructure\\Seeding\\ModelBuilderExtensions.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Seeding\\ModelBuilderExtensions.cs",
+              "ToolTip": "E:\\Software\\Traps\\Infrastructure\\Seeding\\ModelBuilderExtensions.cs",
+              "RelativeToolTip": "Infrastructure\\Seeding\\ModelBuilderExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T07:10:18.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "E:\\Software\\Traps\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAApwJ0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:16:59.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250903081844_Lookups.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Infrastructure\\Data\\Migrations\\20250903081844_Lookups.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\Migrations\\20250903081844_Lookups.cs",
+              "ToolTip": "E:\\Software\\Traps\\Infrastructure\\Data\\Migrations\\20250903081844_Lookups.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\Migrations\\20250903081844_Lookups.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:18:45.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TrapDbContext.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Infrastructure\\Data\\TrapDbContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Data\\TrapDbContext.cs",
+              "ToolTip": "E:\\Software\\Traps\\Infrastructure\\Data\\TrapDbContext.cs",
+              "RelativeToolTip": "Infrastructure\\Data\\TrapDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAACAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T07:11:51.768Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\Software\\Traps\\Core\\Entities\\Auth\\User.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\Auth\\User.cs",
+              "ToolTip": "E:\\Software\\Traps\\Core\\Entities\\Auth\\User.cs",
+              "RelativeToolTip": "Core\\Entities\\Auth\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T08:16:23.099Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
